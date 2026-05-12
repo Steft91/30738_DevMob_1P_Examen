@@ -68,7 +68,7 @@ class _VistaCompraBoletoState extends State<VistaCompraBoleto> {
       backgroundColor: const Color(0xFFF5F7FA),
       appBar: AppBar(
         title: const Text('Compra de boletos'),
-        backgroundColor: const Color(0xFF1565C0),
+        backgroundColor: EsquemaColor.primarioOscuro,
       ),
       body: Padding(
         padding: const EdgeInsets.all(20),
@@ -77,7 +77,7 @@ class _VistaCompraBoletoState extends State<VistaCompraBoleto> {
             const Text(
               'Datos del pasajero',
               style: TextStyle(
-                color: Color(0xFF1565C0),
+                color: Color.fromARGB(255, 79, 113, 151),
                 fontSize: 28,
                 fontWeight: FontWeight.bold,
               ),

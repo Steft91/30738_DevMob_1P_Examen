@@ -14,11 +14,11 @@ class MenuPagina extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Text(
-              'CalculaPro',
+              'BoletosUIO',
               style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
             ),
             Text(
-              'Plantilla MVC',
+              'Compra tus boletos!',
               style: TextStyle(
                 fontSize: 12,
                 color: EsquemaColor.textoSecundario,
@@ -53,14 +53,14 @@ class MenuPagina extends StatelessWidget {
               const Text('Menú principal', style: TemaTipografia.tituloGrande),
               const SizedBox(height: 8),
               const Text(
-                'Seleccione una opción para resolver el ejercicio.',
+                'Seleccione la acción a realizar',
                 style: TemaTipografia.cuerpoSecundario,
               ),
               const SizedBox(height: 24),
 
               MTarjetaMenu(
-                titulo: 'Ejercicio principal',
-                descripcion: 'Ingreso de datos, cálculo y resultado.',
+                titulo: 'COMPRA AHORA',
+                descripcion: 'Ingresa tus datos, boletos y pagos.',
                 icono: Icons.calculate,
                 onTap: () {
                   Navigator.pushNamed(context, '/boletos');

@@ -1,6 +1,8 @@
+import 'package:examen1u1/theme/index.dart';
 import 'package:flutter/material.dart';
 import 'package:examen1u1/model/boleto_model.dart';
 import 'package:examen1u1/view/molecule/m_resumeboleto.dart';
+import 'package:examen1u1/theme/color_scheme.dart';
 
 class VistaNotaVentaBoleto extends StatelessWidget {
   const VistaNotaVentaBoleto({super.key});
@@ -13,7 +15,7 @@ class VistaNotaVentaBoleto extends StatelessWidget {
       backgroundColor: const Color(0xFFF5F7FA),
       appBar: AppBar(
         title: const Text('Nota de venta'),
-        backgroundColor: const Color(0xFF1565C0),
+        backgroundColor: EsquemaColor.primarioOscuro,
       ),
       body: Padding(
         padding: const EdgeInsets.all(20),
